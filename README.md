@@ -4,7 +4,7 @@ Aplikasi GUI desktop interaktif berbasis Java Swing yang menggunakan `java.util.
 
 ## Anggota Kelompok
 - Nama : Muh. Farrell Fawwaz Annaufal  — NIM : (202510370110283)
-- Nama Surya Habib Isa Azali — NIM (202510370110304)
+- Nama : Surya Habib Isa Azali — NIM (202510370110304)
 
 ## Penjelasan Fitur
 1. **Antarmuka GUI Interaktif (Java Swing)**: Menyediakan jendela aplikasi dengan kolom input **Kata**, kolom hasil **Terjemahan** (bersifat *read-only*/*non-editable*), serta tombol **Terjemahkan** (mendukung klik tombol maupun tekan *Enter* dari kolom input).
