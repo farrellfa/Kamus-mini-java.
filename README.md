@@ -23,7 +23,5 @@ Aplikasi GUI desktop interaktif berbasis Java Swing yang menggunakan `java.util.
 ### 3. Penanganan Kata Tidak Ditemukan
 ![Kata Tidak Ada di Kamus](screenshots/kata-tidak-ada.png)
 
-## Cara Menjalankan
-1. Buka proyek di IntelliJ IDEA atau kompilasi file `KamusMini.java`.
-2. Jalankan kelas `KamusMini` (`main` method).
-3. Masukkan kata bahasa Inggris pada kolom **Kata**, lalu klik **Terjemahkan** atau tekan **Enter**.
+
+
