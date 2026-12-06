@@ -14,14 +14,9 @@ Aplikasi GUI desktop interaktif berbasis Java Swing yang menggunakan `java.util.
 
 ## Screenshot Program
 
-### 1. Tampilan Utama
-![Tampilan Utama](tangkapan%20layar/tampilan-utama.png)
-
-### 2. Hasil Terjemahan Ditemukan
-![Hasil Terjemahan](tangkapan%20layar/hasil-terjemahan.png)
-
-### 3. Penanganan Kata Tidak Ditemukan
-![Kata Tidak Ada di Kamus](tangkapan%20layar/kata-tidak-ada.png)
+![Tampilan Utama](screenshot/tampilan-utama.png)
+![Hasil Terjemahan](screenshot/hasil-terjemahan.png)
+![Kata Tidak Ada di Kamus](screenshot/kata-tidak-ada.png)
 
 
 
