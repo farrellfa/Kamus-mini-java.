@@ -13,9 +13,11 @@ Aplikasi GUI desktop interaktif berbasis Java Swing yang menggunakan `java.util.
 4. **Penanganan Exception (`Kata tidak ada di kamus`)**: Ketika kata tidak ditemukan di dalam `HashMap` (`get(k)` bernilai `null`) atau input kosong, sistem memicu *exception* dan menampilkan dialog peringatan **`Kata tidak ada di kamus`**.
 
 ## Screenshot Program
-
+### 1. Tampilan Utama
 ![Tampilan Utama](screenshot/tampilan-utama.png)
+### 2. Hasil Terjemahan Ditemukan
 ![Hasil Terjemahan](screenshot/hasil-terjemah.png)
+### 3. Penanganan Kata Tidak Ditemukan
 ![Kata Tidak Ada di Kamus](screenshot/kata-tidak-ada.png)
 
 
